@@ -1,0 +1,10 @@
+{
+  "extends": "@budmate/tsconfig/nestjs.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@budmate/shared": ["../../packages/shared/src"]
+    }
+  }
+}
